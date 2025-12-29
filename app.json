@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Leaves",
+    "slug": "leaves",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "leaves",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Leaves - Share Your Moments",
+      "shortName": "Leaves",
+      "lang": "en",
+      "scope": "/",
+      "themeColor": "#10b981",
+      "description": "A modern social media platform to share moments and connect with friends",
+      "backgroundColor": "#ffffff",
+      "display": "standalone",
+      "startUrl": "/",
+      "orientation": "portrait-primary",
+      "webManifest": "./public/manifest.json"
+    },
+    "plugins": ["expo-router", "expo-font", "expo-web-browser"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
